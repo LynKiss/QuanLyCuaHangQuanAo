@@ -1,0 +1,14 @@
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\obj\Debug\net9.0\QuanLyCuaHangQuanAo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\obj\Debug\net9.0\QuanLyCuaHangQuanAo.AssemblyInfoInputs.cache
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\obj\Debug\net9.0\QuanLyCuaHangQuanAo.AssemblyInfo.cs
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\obj\Debug\net9.0\QuanLyCuaHangQuanAo.csproj.CoreCompileInputs.cache
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\bin\Debug\net9.0\QuanLyCuaHangQuanAo.exe
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\bin\Debug\net9.0\QuanLyCuaHangQuanAo.deps.json
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\bin\Debug\net9.0\QuanLyCuaHangQuanAo.runtimeconfig.json
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\bin\Debug\net9.0\QuanLyCuaHangQuanAo.dll
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\bin\Debug\net9.0\QuanLyCuaHangQuanAo.pdb
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\obj\Debug\net9.0\QuanLyCuaHangQuanAo.dll
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\obj\Debug\net9.0\refint\QuanLyCuaHangQuanAo.dll
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\obj\Debug\net9.0\QuanLyCuaHangQuanAo.pdb
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\obj\Debug\net9.0\QuanLyCuaHangQuanAo.genruntimeconfig.cache
+C:\Users\linhm\Desktop\New folder\QuanLyCuaHangQuanAo\QuanLyCuaHangQuanAo\obj\Debug\net9.0\ref\QuanLyCuaHangQuanAo.dll

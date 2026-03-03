@@ -1,0 +1,3 @@
+01|Áo|Các loại áo 
+04|Quần|Các loại quần
+02|khác|

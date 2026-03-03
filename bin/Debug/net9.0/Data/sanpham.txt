@@ -1,0 +1,5 @@
+01|Áo Polo|xs|đen|100000|18||5
+02|quần Âu|xs|xanh|100000|30|Quần|5
+03|áo thun trơn|s|đen|120000|12|Áo|5
+05|tất nike|l|trắng|50000|80|Phụ kiện|5
+08|giày Nike |30|trắng|10000000|5|Phụ kiện|5
